@@ -8,12 +8,12 @@ El juego **"Escapando del Galaxy Kebab"** consiste en un scape room donde tienes
 
 **ficheros**
 
-Este programa tiene 2 ficheros en total, uno llamado usuario.txt que tiene la función de una base de datos para poder registrar usuarios y por tanto también iniciar sesión con los datos guardados. Y el otro llamado creditos.txt, es un texto guardado para imprimirlo al final de la partida unicamente si ha conseguido pasarse el juego con vida suficientes.
+Este programa tiene 2 ficheros en total, uno llamado usuario.txt (alojada en login.h y login,c) que tiene la función de una base de datos para poder registrar usuarios y por tanto también iniciar sesión con los datos guardados. Y el otro llamado creditos.txt, es un texto guardado para imprimirlo al final de la partida únicamente si ha conseguido pasarse el juego con vida suficientes.
 **USUARIO.txt:**
 
 Esta compuesta por una estructura llamada usuario, con dos vectores de tipo carácter para almacenar el nick y la contraseña.
 Una función tipo int que nos devolverá un numero u otro según si el fichero se ha abierto correctamente o no.
-Y las funciones void de iniciar sesión y registar.
+Y las funciones void de iniciar sesión y registrar.
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/prototipologin.jpeg)
 
 En la función int hay que pasarle el vector estructura y el puntero int. Si el fichero no se abre correctamente la función nos devolverá un 0, y si el fichero se puede abrir correctamente no delvolverá un 0.
@@ -59,6 +59,7 @@ Se lee y se muestra en el programa al final de la última sala únicamente si ha
 
 **FUNCIÓN CRONOSEC**
 
+Alojada en crono.h y crono.c
 Esta función mide los segundos en los que el jugador ha logrado pasarse una sala. Es una especie de cronómetro, que permite desafiar al jugador y poder batir sus tiempos.
 Está programada con la librería time.h, tiene un único prototipo que recibe un número entero (0 si se quiere empezar a contar el tiempo y 1 si se quiere detener el tiempo).
 
