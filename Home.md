@@ -4,6 +4,37 @@ El juego **"Escapando del Galaxy Kebab"** consiste en un scape room donde tienes
 
 **1.- Funcionamiento**
 
+Al correr el programa ves una pantalla donde te da dos opciones: inicar el juego o salir de el.
+
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/1.PNG)
+
+Después de iniciar el juego, el programa te pide registrarte o iniciar sesión.
+
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/2.PNG)
+
+Tras registrarte o iniciar sesión, te vuelve a dar dos opciones: leer las instrucciones del juego o empezar a jugar
+
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/3.PNG)
+
+Si decides leer las instrucciones te lleva a un texto donde se explica el funcionamiento del juego. Ahí también se podrá recibir más información acerca de otros aspectos del juego. 
+
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/4.PNG)
+
+Tras salir de las instrucciones se vuelven a dar dos opciones:
+
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/5.PNG)
+
+Si se decide empezar a jugar tendrás que elegir el modo de juego:
+
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/6.PNG)
+
+Tras elegirlo, empieza la partida.
+
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/7.PNG)
+
+En este link está un gameplay del juego en modo difícil donde se ven todas las soluciones y todo el desarrollo del juego.
+
+
 **2.- Explicación del código**
 
 **ficheros**
@@ -74,8 +105,8 @@ Funcionamiento en el programa:
 
 **3.- Organización del trabajo**
 
-Por problemas de solapamientos con el código, decidimos crear una carpeta individual para cada miembro del equipo donde se desarrollaba la parte de cada uno. En un primer momento se creo un archivo común con el menú y los prototipos de las funciones a desarrollar. Después de haber acabado cada uno su parte, Álex se encargó de unificarlo todo y subirlo en la carpeta **programa final**. Ahí están **todos los archivos respectivos al trabajo**. El resto de carpetas nos han  sido de utilidad para trabajar individualmente pero los archivos que contienen son solo borradores incompletos.
+Por problemas de solapamientos con el código, decidimos crear una carpeta individual para cada miembro del equipo donde se desarrollaba la parte de cada uno. En un primer momento se creó un archivo común con el menú y los prototipos de las funciones a desarrollar. Después de haber acabado cada uno su parte, Álex se encargó de unificarlo todo y subirlo en la carpeta **programa final**. Ahí están **todos los archivos respectivos al trabajo**. El resto de carpetas nos han  sido de utilidad para trabajar individualmente pero los archivos que contienen son solo borradores incompletos.
 
 **4.- Resultado final**
 
-En comparación con los objetivos iniciales, hemos conseguido crear un videojuego estilo 'escape room' correctamente. Tiene distintos niveles de dificultad, una historia interesante y preguntas tanto divertidas como curiosas. 
+En comparación con los objetivos iniciales, hemos conseguido crear un videojuego estilo 'escape room' correctamente. Tiene distintos niveles de dificultad, una historia interesante y preguntas tanto divertidas como curiosas. Además, es fácilmente modificable, ya que se pueden añadir salas con tan sólo crear una función y añadirla a la dificultad donde se quiera poner. También se pueden cambiar las preguntas de manera sencilla. 
