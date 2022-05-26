@@ -46,10 +46,10 @@ Pide al usuario el nick y la contraseña, comprueba si los datos introducidos es
 CREDITOS.txt
 
 Es un fichero que guarda un texto, en este caso los créditos del juego:
-![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/ficherocreditos.jpeg)
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/creditos.jpeg)
 
 Se lee y se muestra en el programa al final de la última sala únicamente si has conseguido pasártelo con vida.
-![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/creditos.jpeg)
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/ficherocreditos.jpeg)
 
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/creditosprograma.jpeg)
 
