@@ -32,6 +32,13 @@ La ultima acción es esta función es imprimir en el fichero el nick y la contra
 La función login recibe una cadena de caracteres (va a ser el nick que introduzca el usuario),el puntero(para la posición asignada en la primera función) y por último el vector estructuras para poder almacenar el nick y la contraseña en este mismo vector y poder imprimirlo fácilmente en el fichero txt.
 Pide al usuario el nick y la contraseña, comprueba si los datos introducidos están almacenados en el fichero y por tanto son correctos o no están en el fichero y por tanto los datos introducidos son incorrectos.(Se comprueba por la librería string.h y con un bucle for, recorriendo todo el vector estructuras).
 
+CREDITOS.txt
+Es un fichero que guarda un texto, en este caso los créditos del juego:
+
+Se lee y se muestra en el programa al final de la última sala únicamente si has conseguido pasártelo con vida.
+
+
+
 funciones con sus prototipos
 
 
