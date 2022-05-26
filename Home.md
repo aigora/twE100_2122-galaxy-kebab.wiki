@@ -78,4 +78,4 @@ Por problemas de solapamientos con el código, decidimos crear una carpeta indiv
 
 **4.- Resultado final**
 
-En comparación con los objetivos iniciales, hemos conseguido crear un videojuego estilo 'escape room' correctamente. Tiene distintos niveles de dificultad, una historia interesante y preguntas tanto divertidas como curiosas
+En comparación con los objetivos iniciales, hemos conseguido crear un videojuego estilo 'escape room' correctamente. Tiene distintos niveles de dificultad, una historia interesante y preguntas tanto divertidas como curiosas. 
