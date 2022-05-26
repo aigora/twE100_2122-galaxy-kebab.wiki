@@ -42,6 +42,13 @@ Se lee y se muestra en el programa al final de la última sala únicamente si ha
 
 funciones con sus prototipos
 
+FUNCIÓN CRONOSEC
+
+Esta función mide los segundos en los que el jugador ha logrado pasarse una sala. Es una especie de cronómetro, que permite desafiar al jugador y poder batir sus tiempos.
+Está programada con la librería time.h, tiene un único prototipo que recibe un número entero (0 si se quiere empezar a contar el tiempo y 1 si se quiere detener el tiempo).
+
+
+
 
 **3.- Organización del trabajo**
 
