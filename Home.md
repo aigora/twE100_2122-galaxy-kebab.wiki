@@ -1,4 +1,3 @@
-![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/prototipologin.jpeg)
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/logo.png)
 
 El juego **"Escapando del Galaxy Kebab"** consiste en un scape room donde tienes que salir de un restaurante donde te han secuestrado. Durante la partida el jugador tendrá que pasar varias salas respondiendo varias preguntas que le harán ganar o perder vidas. El objetivo es conseguir pasarse el juego con la mayor cantidad de vidas posible.
@@ -15,6 +14,7 @@ USUARIO.txt:
 Esta compuesta por una estructura llamada usuario, con dos vectores de tipo carácter para almacenar el nick y la contraseña.
 Una función tipo int que nos devolverá un numero u otro según si el fichero se ha abierto correctamente o no.
 Y las funciones void de iniciar sesión y registar.
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/prototipologin.jpeg)
 
 En la función int hay que pasarle el vector estructura y el puntero int. Si el fichero no se abre correctamente la función nos devolverá un 0, y si el fichero se puede abrir correctamente nos devolverá un 1.
 
