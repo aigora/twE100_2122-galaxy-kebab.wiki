@@ -1,4 +1,4 @@
-![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/logo.png)
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/logo.png)![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/logo.png)
 
 El juego **"Escapando del Galaxy Kebab"** consiste en un scape room donde tienes que salir de un restaurante donde te han secuestrado. Durante la partida el jugador tendrá que pasar varias salas respondiendo varias preguntas que le harán ganar o perder vidas. El objetivo es conseguir pasarse el juego con la mayor cantidad de vidas posible.
 
