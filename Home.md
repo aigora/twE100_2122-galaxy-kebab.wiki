@@ -74,4 +74,6 @@ Funcionamiento en el programa:
 
 **3.- Organización del trabajo**
 
+Por problemas de solapamientos con el código, decidimos crear una carpeta individual para cada miembro del equipo donde se desarrollaba la parte de cada uno. En un primer momento se creo un archivo común con el menú y los prototipos de las funciones a desarrollar. Después de haber acabado cada uno su parte, Álex se encargó de unificarlo todo y subirlo en la carpeta **programa final**. Ahí están **todos los archivos respectivos al trabajo**. El resto de carpetas nos han  sido de utilidad para trabajar individualmente pero los archivos que contienen son solo borradores incompletos.
+
 **4.- Resultado final**
