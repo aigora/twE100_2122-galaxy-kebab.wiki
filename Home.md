@@ -17,9 +17,9 @@ Y las funciones void de iniciar sesión y registar.
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/prototipologin.jpeg)
 
 En la función int hay que pasarle el vector estructura y el puntero int. Si el fichero no se abre correctamente la función nos devolverá un 0, y si el fichero se puede abrir correctamente nos devolverá un 1.
-![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/login.jpeg)
 
 Si el fichero se ha abierto correctamente, el siguiente paso es leer el propio fichero y asignarle un valor al puntero. Para así contar los usuarios ya registrados y en caso de registrar un nuevo usuario, asignarle su posición correspondiente para que no se produzcan solapamientos con otros usuarios.
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/login.jpeg)
 
 Pasamos a las funciones registrar y login.
 La función registrar recibe una cadena de caracteres (va a ser el nick que introduzca el usuario),el puntero(para la posición asignada anteriormente) y por último el vector estructuras para poder almacenar el nick y la contraseña en este mismo vector y poder imprimirlo fácilmente en el fichero txt.
