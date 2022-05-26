@@ -7,6 +7,28 @@ El juego **"Escapando del Galaxy Kebab"** consiste en un scape room donde tienes
 **2.- Explicación del código**
 
 ficheros
+Este programa tiene 2 ficheros en total, uno llamado usuario.txt que tiene la función de una base de datos para poder registrar usuarios y por tanto también iniciar sesión con los datos guardados. Y el otro llamado creditos.txt, es un texto guardado para imprimirlo al final de la partida unicamente si ha conseguido pasarse el juego con vida suficientes.
+USUARIO.txt:
+Esta compuesta por una estructura llamada usuario, con dos vectores de tipo carácter para almacenar el nick y la contraseña.
+Una función tipo int que nos devolverá un numero u otro según si el fichero se ha abierto correctamente o no.
+Y las funciones void de iniciar sesión y registar.
+
+En la función int hay que pasarle el vector estructura y el puntero int. Si el fichero no se abre correctamente la función nos devolverá un 0, y si el fichero se puede abrir correctamente nos devolverá un 1.
+
+Si el fichero se ha abierto correctamente, el siguiente paso es leer el propio fichero y asignarle un valor al puntero. Para así contar los usuarios ya registrados y en caso de registrar un nuevo usuario, asignarle su posición correspondiente para que no se produzcan solapamientos con otros usuarios.
+
+Pasamos a las funciones registrar y login.
+La función registrar recibe una cadena de caracteres (va a ser el nick que introduzca el usuario),el puntero(para la posición asignada anteriormente) y por último el vector estructuras para poder almacenar el nick y la contraseña en este mismo vector y poder imprimirlo fácilmente en el fichero txt.
+El primer paso es comprobar si el nick introducido ya esta almacenado en el fichero.
+
+Si el nick no está en el fichero el programa continua y guarda en el vector estructura con su posición correspondiente el nick introducido.
+
+Hacemos el mismo proceso con la contraseña. Primero comprobamos si existe la contraseña en el fichero(librería string.h), en caso contrario lo almacenamos en nuestro vector estructura.
+
+La ultima acción es esta función es imprimir en el fichero el nick y la contraseña.
+
+La función login recibe una cadena de caracteres (va a ser el nick que introduzca el usuario),el puntero(para la posición asignada en la primera función) y por último el vector estructuras para poder almacenar el nick y la contraseña en este mismo vector y poder imprimirlo fácilmente en el fichero txt.
+Pide al usuario el nick y la contraseña, comprueba si los datos introducidos están almacenados en el fichero y por tanto son correctos o no están en el fichero y por tanto los datos introducidos son incorrectos.(Se comprueba por la librería string.h y con un bucle for, recorriendo todo el vector estructuras).
 
 funciones con sus prototipos
 
