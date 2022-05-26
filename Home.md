@@ -6,10 +6,10 @@ El juego **"Escapando del Galaxy Kebab"** consiste en un scape room donde tienes
 
 **2.- Explicación del código**
 
-ficheros
+**ficheros**
 
 Este programa tiene 2 ficheros en total, uno llamado usuario.txt que tiene la función de una base de datos para poder registrar usuarios y por tanto también iniciar sesión con los datos guardados. Y el otro llamado creditos.txt, es un texto guardado para imprimirlo al final de la partida unicamente si ha conseguido pasarse el juego con vida suficientes.
-USUARIO.txt:
+**USUARIO.txt:**
 
 Esta compuesta por una estructura llamada usuario, con dos vectores de tipo carácter para almacenar el nick y la contraseña.
 Una función tipo int que nos devolverá un numero u otro según si el fichero se ha abierto correctamente o no.
@@ -43,7 +43,7 @@ Pide al usuario el nick y la contraseña, comprueba si los datos introducidos es
 
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/loginprograma.jpeg)
 
-CREDITOS.txt
+**CREDITOS.txt**
 
 Es un fichero que guarda un texto, en este caso los créditos del juego:
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/creditos.jpeg)
@@ -55,9 +55,9 @@ Se lee y se muestra en el programa al final de la última sala únicamente si ha
 
 
 
-funciones con sus prototipos
+**funciones con sus prototipos**
 
-FUNCIÓN CRONOSEC
+**FUNCIÓN CRONOSEC**
 
 Esta función mide los segundos en los que el jugador ha logrado pasarse una sala. Es una especie de cronómetro, que permite desafiar al jugador y poder batir sus tiempos.
 Está programada con la librería time.h, tiene un único prototipo que recibe un número entero (0 si se quiere empezar a contar el tiempo y 1 si se quiere detener el tiempo).
