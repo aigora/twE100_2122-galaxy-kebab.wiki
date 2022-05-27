@@ -88,7 +88,7 @@ Se lee y se muestra en el programa al final de la última sala únicamente si ha
 
 
 
-**FUNCIONES CON SUSS PROTOTIPOS**
+**FUNCIONES CON SUS PROTOTIPOS**
 
 **FUNCIONES DE LAS SALAS**
 
