@@ -140,6 +140,16 @@ Según los valores de las variables se ganará,se perderá o se empatará.
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/raya4.png)
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/raya5.png)
 
+La función del turno del usuario, en el que se contempla todos los casos posibles. En los 9 casos posibles, si está ocupada la casilla o no. El usuario tendrá como ficha la 'X'.
+
+La función del turno del pc, en el que se contempla todos los casos posibles. En los 9 casos posibles, si está ocupada la casilla o no. El usuario tendrá como ficha la 'O'.
+
+Así es como se imprime el tablero.
+
+Todas las posibles situaciones se programan para saber si se ha empatado, ganado o perdido.
+
+
+
 
 
 
