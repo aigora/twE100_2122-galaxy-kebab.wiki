@@ -149,8 +149,13 @@ La función del turno del pc, en el que se contempla todos los casos posibles. E
 Así es como se imprime el tablero.
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/raya8.png)
 
-Todas las posibles situaciones se programan para saber si se ha empatado, ganado o perdido.
+Todas las posibles situaciones se programan para saber si se ha empatado, ganado o perdido. Esto es una situación.
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/raya9.png)
+
+Así se vería en el programa:
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/raya1.png)
+
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/raya10.png)
 
 
 
