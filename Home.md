@@ -36,6 +36,7 @@ En este link está un gameplay del juego en modo difícil donde se ven todas las
 
 
 **2.- Explicación del código**
+
 El juego se ha hecho en el entorno de programación **CODEBLOCKS**
 **ficheros**
 
