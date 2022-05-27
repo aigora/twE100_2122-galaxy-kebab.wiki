@@ -102,6 +102,12 @@ Desarrollo de la función:
 Funcionamiento en el programa:
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/cronoprograma.jpeg)
 
+**AHORCADO**
+
+Estos son los prototipos de las funciones del ahorcado:
+
+
+
 
 
 **3.- Organización del trabajo**
