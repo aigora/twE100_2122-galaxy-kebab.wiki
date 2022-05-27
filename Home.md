@@ -108,6 +108,8 @@ Funcionamiento en el programa:
 
 Por problemas de solapamientos con el código, decidimos crear una carpeta individual para cada miembro del equipo donde se desarrollaba la parte de cada uno. En un primer momento se creó un archivo común con el menú y los prototipos de las funciones a desarrollar. Después de haber acabado cada uno su parte, Álex se encargó de unificarlo todo y subirlo en la carpeta **programa final**. Ahí están **todos los archivos respectivos al trabajo**.Con sus respectivas cabeceras y sus desarrollos en los archivos .c, así queda más ordenado y por tanto más fácil de encontrar el código que se quiera revisar. El resto de carpetas con los nombres de los integrantes nos han  sido de utilidad para trabajar individualmente, pero los archivos que contienen son solo borradores incompletos. La carpeta importante es **PROGRAMA FINAL**. Con el archivo cbp y todos los demás para que funcione correctamente.
 
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/carpeta.png)
+
 **4.- Resultado final**
 
 En comparación con los objetivos iniciales, hemos conseguido crear un videojuego estilo 'escape room' correctamente. Tiene distintos niveles de dificultad, una historia interesante y preguntas tanto divertidas como curiosas. Además, es fácilmente modificable, ya que se pueden añadir salas con tan sólo crear una función y añadirla a la dificultad donde se quiera poner. También se pueden cambiar las preguntas de manera sencilla. 
