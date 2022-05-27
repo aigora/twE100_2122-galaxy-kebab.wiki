@@ -113,7 +113,12 @@ Por problemas de solapamientos con el código, decidimos crear una carpeta indiv
 **4.- Resultado final**
 
 En comparación con los objetivos iniciales, hemos conseguido crear un videojuego estilo 'escape room' correctamente. Tiene distintos niveles de dificultad, una historia interesante, dos juegos entretenidos y preguntas tanto divertidas como curiosas. Además, es fácilmente modificable, ya que se pueden añadir salas con tan sólo crear una función y añadirla a la dificultad donde se quiera poner. También se pueden cambiar las preguntas de manera sencilla. 
+
 Diagrama de flujo:
 
+Se ha ido actualizando conforme íbamos avanzando en el desarrollo del programa. Al principio teníamos una idea mucho más general sobre el trabajo y nos ayudo a ver esa idea de forma esquematizada. Fuimos añadiendo los ficheros, las salas, la distribución del menú. Este es el resultado final del diagrama de flujo, contiene toda la idea del trabajo de forma esquematizada:
+
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/diagrama.png)
+
+
 
