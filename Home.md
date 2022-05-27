@@ -113,7 +113,7 @@ Guardamos en el vector de cadenas de caracteres las palabras a adivinar en este 
 
 Empezamos con el bucle do-while, este bucle no terminará hasta que las oportunidades se acaben o si ha ganado el usuario. Utilizamos system ("cls") para limpiar la pantalla por cada intento y así actualizar el juego. Al principio del bucle, se rellena con _ o espacios, típico del juego del ahorcado. Se mide también la dimensión de la palabra escogida y se lo asignamos a la variable dimensión. Con ayuda de la librería string.h, podemos comprobar la longitud de la palabra y si la palabra es igual a la palabra que ha introducido el usuario.
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/ahorcado3.png)
-
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/ahorcado4.png)
 
 
 
