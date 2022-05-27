@@ -36,7 +36,7 @@ En este link está un gameplay del juego en modo difícil donde se ven todas las
 
 
 **2.- Explicación del código**
-
+El juego se ha hecho en el entorno de programación **CODEBLOCKS**
 **ficheros**
 
 Este programa tiene 2 ficheros en total, uno llamado usuario.txt (alojada en login.h y login,c) que tiene la función de una base de datos para poder registrar usuarios y por tanto también iniciar sesión con los datos guardados. Y el otro llamado creditos.txt, es un texto guardado para imprimirlo al final de la partida únicamente si ha conseguido pasarse el juego con vida suficientes.
