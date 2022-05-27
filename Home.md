@@ -103,8 +103,9 @@ Funcionamiento en el programa:
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/8cadb8bbae8eda6500cf12ec396f5b148d89bb0e/images/cronoprograma.jpeg)
 
 **AHORCADO**
-
-Estos son los prototipos de las funciones del ahorcado:
+Este juego se encuentra en la sala 4.
+Este es el único prototipo de la función ahorcado, que la llamaremos cuando sea necesario en el modo difícil. En el que recibe un numero entero que son las vidas que lleva el usuario en ese momento.
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/ahorcado1.png)
 
 
 
