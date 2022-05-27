@@ -105,7 +105,10 @@ Funcionamiento en el programa:
 **AHORCADO**
 Este juego se encuentra en la sala 4.
 Este es el único prototipo de la función ahorcado, que la llamaremos cuando sea necesario en el modo difícil. En el que recibe un numero entero que son las vidas que lleva el usuario en ese momento.
+
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/ahorcado1.png)
+Guardamos en el vector de cadenas de caracteres las palabras a adivinar en este caso hemos seleccionado 7 palabras pero se puede ampliar todo lo que se quiera. Se genera un número aleatorio, para elegir una palabra aleatoria del vector. Hay diferentes variables que nos servirán a lo largo del programa (están explicadas en el programa).
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/ahorcado2.png)
 
 
 
