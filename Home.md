@@ -105,7 +105,7 @@ Funcionamiento en el programa:
 
 **3.- Organización del trabajo**
 
-Por problemas de solapamientos con el código, decidimos crear una carpeta individual para cada miembro del equipo donde se desarrollaba la parte de cada uno. En un primer momento se creó un archivo común con el menú y los prototipos de las funciones a desarrollar. Después de haber acabado cada uno su parte, Álex se encargó de unificarlo todo y subirlo en la carpeta **programa final**. Ahí están **todos los archivos respectivos al trabajo**.Con sus respectivas cabeceras y sus desarrollos en los archivos .c, así queda más ordenado y por tanto más fácil de encontrar el código que se quiera revisar. El resto de carpetas nos han  sido de utilidad para trabajar individualmente pero los archivos que contienen son solo borradores incompletos.
+Por problemas de solapamientos con el código, decidimos crear una carpeta individual para cada miembro del equipo donde se desarrollaba la parte de cada uno. En un primer momento se creó un archivo común con el menú y los prototipos de las funciones a desarrollar. Después de haber acabado cada uno su parte, Álex se encargó de unificarlo todo y subirlo en la carpeta **programa final**. Ahí están **todos los archivos respectivos al trabajo**.Con sus respectivas cabeceras y sus desarrollos en los archivos .c, así queda más ordenado y por tanto más fácil de encontrar el código que se quiera revisar. El resto de carpetas con los nombres de los integrantes nos han  sido de utilidad para trabajar individualmente, pero los archivos que contienen son solo borradores incompletos. La carpeta importante es **PROGRAMA FINAL**. Con el archivo cbp y todos los demás para que funcione correctamente.
 
 **4.- Resultado final**
 
