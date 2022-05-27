@@ -112,4 +112,4 @@ Por problemas de solapamientos con el código, decidimos crear una carpeta indiv
 
 **4.- Resultado final**
 
-En comparación con los objetivos iniciales, hemos conseguido crear un videojuego estilo 'escape room' correctamente. Tiene distintos niveles de dificultad, una historia interesante y preguntas tanto divertidas como curiosas. Además, es fácilmente modificable, ya que se pueden añadir salas con tan sólo crear una función y añadirla a la dificultad donde se quiera poner. También se pueden cambiar las preguntas de manera sencilla. 
+En comparación con los objetivos iniciales, hemos conseguido crear un videojuego estilo 'escape room' correctamente. Tiene distintos niveles de dificultad, una historia interesante, dos juegos entretenidos y preguntas tanto divertidas como curiosas. Además, es fácilmente modificable, ya que se pueden añadir salas con tan sólo crear una función y añadirla a la dificultad donde se quiera poner. También se pueden cambiar las preguntas de manera sencilla. 
