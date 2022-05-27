@@ -88,11 +88,25 @@ Se lee y se muestra en el programa al final de la última sala únicamente si ha
 
 
 
-**funciones con sus prototipos**
+**FUNCIONES CON SUSS PROTOTIPOS**
 
 **FUNCIONES DE LAS SALAS**
 
 Para que fuera más fácil actualizar el juego y los modos de dificultad, hemos creado una función para cada sala. En el modo fácil están las salas 1, 2 y 5; mientras que en el modo difícil están las salas 1, 2, 3, 4, y 5. Los códigos de estas salas están divididos en fácil.c y difícil.c.
+
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/menu1.PNG)
+
+En esta imagen podemos ver que al elegir la dificultad te lleva a dos funciones: juegofacil y juegodificil. Ambas son voids donde están las salas que corresponden a cada modo. 
+
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/menu2.PNG)
+
+Este es el void juegofacil. Aquí se incluyen las salas de de ese modo. Más abajo está el desarrollo de las salas. Estas incluyen mayoritariamente printf con la historia. La manera de responder a las preguntas es con un bucle do while, donde se escanea con scanf la cadena de caracteres escrita por el usuario. Se compara y si es igual hay varias opciones: Si se ha acertado a la primera se gana una vida y en las sucesivas no. Si se falla la pregunta, hay más intentos (2 o 3, dependen de la pregunta). Si no se acierta se pierde una vida.
+
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/f1.PNG)
+
+Este es el void juegodificil:
+
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/menu3.PNG)
 
 **FUNCIÓN CRONOSEC**
 
