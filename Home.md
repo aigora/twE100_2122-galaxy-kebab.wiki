@@ -153,14 +153,10 @@ Todas las posibles situaciones se programan para saber si se ha empatado, ganado
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/raya9.png)
 
 Así se vería en el programa:
+
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/raya1.png)
 
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/raya10.png)
-
-
-
-
-
 
 **3.- Organización del trabajo**
 
