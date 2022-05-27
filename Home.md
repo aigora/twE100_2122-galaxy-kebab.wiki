@@ -123,7 +123,8 @@ En el programa se vería tal que así:
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/ahorcado6.png)
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/ahorcado7.png)
 
-
+**TRES EN RAYA**
+Este juego se encuentra en la sala 4
 
 
 **3.- Organización del trabajo**
