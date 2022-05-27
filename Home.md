@@ -115,6 +115,9 @@ Empezamos con el bucle do-while, este bucle no terminará hasta que las oportuni
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/ahorcado3.png)
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/ahorcado4.png)
 
+En el momento en el que se consigue la palabra completa se le asigna el valor '1' a la variable win.
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/ahorcado5.png)
+
 
 
 
