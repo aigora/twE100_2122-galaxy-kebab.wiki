@@ -119,6 +119,7 @@ En el momento en el que se consigue la palabra completa se le asigna el valor '1
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/ahorcado5.png)
 
 En el programa se vería tal que así:
+
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/ahorcado6.png)
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/ahorcado7.png)
 
