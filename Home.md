@@ -115,5 +115,5 @@ Por problemas de solapamientos con el código, decidimos crear una carpeta indiv
 En comparación con los objetivos iniciales, hemos conseguido crear un videojuego estilo 'escape room' correctamente. Tiene distintos niveles de dificultad, una historia interesante, dos juegos entretenidos y preguntas tanto divertidas como curiosas. Además, es fácilmente modificable, ya que se pueden añadir salas con tan sólo crear una función y añadirla a la dificultad donde se quiera poner. También se pueden cambiar las preguntas de manera sencilla. 
 Diagrama de flujo:
 
-![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/DIAGRAMADEFLUJO (2).png)
+[DIAGRAMADEFLUJO (2).png](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/DIAGRAMADEFLUJO (2).png)
 
