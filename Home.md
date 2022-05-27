@@ -32,8 +32,6 @@ Tras elegirlo, empieza la partida.
 
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/7.PNG)
 
-En este link está un gameplay del juego en modo difícil donde se ven todas las soluciones y todo el desarrollo del juego.
-
 
 **2.- Explicación del código**
 
