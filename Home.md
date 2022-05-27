@@ -38,7 +38,8 @@ En este link está un gameplay del juego en modo difícil donde se ven todas las
 **2.- Explicación del código**
 
 El juego se ha hecho en el entorno de programación **CODEBLOCKS**
-**ficheros**
+
+**Ficheros:**
 
 Este programa tiene 2 ficheros en total, uno llamado usuario.txt (alojada en login.h y login,c) que tiene la función de una base de datos para poder registrar usuarios y por tanto también iniciar sesión con los datos guardados. Y el otro llamado creditos.txt, es un texto guardado para imprimirlo al final de la partida únicamente si ha conseguido pasarse el juego con vida suficientes.
 **USUARIO.txt:**
@@ -88,6 +89,10 @@ Se lee y se muestra en el programa al final de la última sala únicamente si ha
 
 
 **funciones con sus prototipos**
+
+**FUNCIONES DE LAS SALAS**
+
+Para que fuera más fácil actualizar el juego y los modos de dificultad, hemos creado una función para cada sala. En el modo fácil están las salas 1, 2 y 5; mientras que en el modo difícil están las salas 1, 2, 3, 4, y 5. Los códigos de estas salas están divididos en fácil.c y difícil.c.
 
 **FUNCIÓN CRONOSEC**
 
