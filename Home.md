@@ -124,16 +124,21 @@ En el programa se vería tal que así:
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/ahorcado7.png)
 
 **TRES EN RAYA**
+
 Este juego se encuentra en la sala 4.
+
 Prototipos de las funciones que vamos a utilizar para este juego (están explicadas en el mismo  programa)
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/raya2.png)
 
 La función que  llama a la función que así mismo llama a las otras funciones.
+
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/raya3.png)
+
 Se da los valores al tablero para que el usuario pueda elegir la posición de la ficha. Si el numero de intentos es par el turno es para el usuario.
 En un bucle do-while.
 Según los valores de las variables se ganará,se perderá o se empatará.
 ![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/raya4.png)
+![](https://github.com/aigora/twE100_2122-galaxy-kebab/blob/master/images/raya5.png)
 
 
 
